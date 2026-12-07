@@ -11852,6 +11852,12 @@ textarea.form-control-lg {
     object-fit: cover;
     object-position: 0px -40px;
   }
+  #pic2 {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+  }
   .socials svg .svg {
     width: 96px;
     height: 128px;
