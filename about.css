@@ -11858,6 +11858,13 @@ textarea.form-control-lg {
     height: 200px;
     object-fit: cover;
   }
+  #pic3 {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    filter: brightness(120%);
+  }
   .socials svg .svg {
     width: 96px;
     height: 128px;
